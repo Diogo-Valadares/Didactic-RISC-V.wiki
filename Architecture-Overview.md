@@ -1,8 +1,8 @@
+> [[**← Previous Page**](../) | [**Next Page →**](./introduction)]
+
 # 🖥️ The DRISC-V Architecture
 
-This chapter provides detailed information about the implementation of the **DRISC-V architecture**. Some technical aspects may not be fully described here and are instead referenced in the [RISC-V Ratified ISA Specification](https://lf-riscv.atlassian.net/wiki/spaces/HOME/pages/16154769/RISC-V+Technical+Specifications#ISA-Specifications).
-
-This documentation focuses on how specific components of the architecture have been implemented and how they interact with the I/O devices developed for this project.
+This chapter provides detailed information about the implementation of the **DRISC-V architecture**, focusing on how specific components of the architecture have been implemented and how they interact with the I/O devices developed for this project.
 
 ---
 
@@ -10,7 +10,7 @@ This documentation focuses on how specific components of the architecture have b
 
 ### [1. Overview](./architecture-overview)
 
-#### [1.1 Introduction](./architecture-introduction)  
+#### [1.1 Introduction](./introduction)  
 > General context and goals of the DRISC-V design.
 
 #### [1.2 RISC-V Implementation](./risc-v-implementation)
