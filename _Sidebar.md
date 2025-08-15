@@ -1,13 +1,13 @@
 # DRISC-V Architecture Wiki
 
-## [Architecture Overview](./architecture-overview)
-1. [Overview](./architecture-overview)  
+## [**Architecture Overview**](./architecture-overview)
+1. [**Overview**](./architecture-overview)  
  1.1 [Introduction](./introduction)  
  1.2 [RISC-V Implementation](./risc-v-implementation)  
   1.2.1 [Available Instruction Set](./available-instruction-set)  
   1.2.2 [Available Non-ISA Features](./available-non-isa-features)  
 
-2. [Main Internal Components](./main-internal-components)  
+2. [**Main Internal Components**](./main-internal-components)  
  2.1 [ALU](./alu)  
  2.2 [Register File](./register-file)  
  2.3 [Program Counter](./program-counter)  
@@ -16,7 +16,7 @@
  2.6 [Operation Controller](./operation-controller)  
  2.7 [CSR Controller](./csr-controller)  
 
-3. [I/O Devices](./io-devices)  
+3. [**I/O Devices**](./io-devices)  
  3.1 [Input Devices](./input-devices)  
   3.1.1 [Keyboard](./keyboard)  
   3.1.2 [Switches and Joystick](./switches-and-joystick)  
@@ -27,8 +27,8 @@
   3.2.2 [Terminal](./terminal)  
   3.2.3 [Software Interrupt Register](./software-interrupt-register)  
 
-## [Logisim Simulation](./logisim-simulation)
+## [**Logisim Simulation**](./logisim-simulation)
 
-## [SystemVerilog Simulation](./systemverilog-simulation)
+## [**SystemVerilog Simulation**](./systemverilog-simulation)
 
-## [Assembler Guide](./assembler-guide)
+## [**Assembler Guide**](./assembler-guide)
