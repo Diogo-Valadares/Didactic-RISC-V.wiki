@@ -8,12 +8,12 @@ This chapter provides detailed information about the implementation of the **DRI
 
 ## 📑 Summary
 
-### [1. Overview](./architecture-overview)
+### 1. Overview
 
 #### [1.1 Introduction](./introduction)  
 > General context and goals of the DRISC-V design.
 
-#### [1.2 RISC-V Implementation](./risc-v-implementation)
+#### 1.2 RISC-V Implementation
 
 ##### [1.2.1 Available Instruction Set](./available-instruction-set)  
 > Instructions supported from the RISC-V specification.
