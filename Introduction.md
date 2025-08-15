@@ -1,3 +1,5 @@
+> [[**← Previous Page**](./Architecture-Overview) | [**Next Page →**](./available-instruction-set)]
+
 # Introduction
 
 The **DRISC-V architecture** was developed as part of a monography project, using the original RISC I architecture as a foundation. It was later refactored and extended based on the official **RISC-V specification**.
