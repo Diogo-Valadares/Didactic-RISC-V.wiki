@@ -42,27 +42,25 @@ This documentation focuses on how specific components of the architecture have b
 
 ### 3. I/O Devices
 
-#### 3.1 Input Devices
-- **3.1.1 Keyboard**  
-  Provides typing input.
+- **3.1 Input Devices**
+  - **3.1.1 Keyboard**  
+    Provides typing input.
 
-- **3.1.2 Switches and Joystick**  
-  Provides binary and directional input.
+  - **3.1.2 Switches and Joystick**  
+    Provides binary and directional input.
 
-- **3.1.3 Random Number Generator**  
-  Provides pseudo-random values.
+  - **3.1.3 Random Number Generator**  
+    Provides pseudo-random values.
 
-- **3.1.4 Real-Time Device**  
-  Provides time-based data for scheduling or delays.
+  - **3.1.4 Real-Time Device**  
+    Provides time-based data for scheduling or delays.
 
-#### 3.2 Output Devices
-- **3.2.1 Screen**  
-  Displays graphical output.
+- **3.2 Output Devices**
+  - **3.2.1 Screen**  
+    Displays graphical output.
 
-- **3.2.2 Terminal**  
-  Displays text information.
+  - **3.2.2 Terminal**  
+    Displays text information.
 
-- **3.2.3 Software Interrupt Register**  
-  Triggers software-based interrupts for control flow.
-
----
+  - **3.2.3 Software Interrupt Register**  
+    Triggers software-based interrupts for control flow.
