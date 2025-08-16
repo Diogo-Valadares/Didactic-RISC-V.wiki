@@ -24,4 +24,8 @@ The following image shows a simplified diagram of all internal components, along
 
 > **Note**: There are short buses connecting the CSR Controller to both the Operation Controller and the Program Counter. These have been omitted from the diagram as they are highly specialized and not part of the general data flow.
 
-<img width="1954" height="932" alt="DRISC-V Internal Architecture Diagram" src="https://github.com/user-attachments/assets/6b734edf-eaee-4872-b48d-d0462833d648" />
+<img alt="DRISC-V Internal Architecture Diagram" src="https://github.com/user-attachments/assets/6b734edf-eaee-4872-b48d-d0462833d648" />
+
+Both simulations have been configured so that the CSR Controller can be easily removed. This allows for a simpler system configuration and disables the `U`, `Zicsr`, and `Zicntr` extensions.
+
+There is also a small component that was not previously mentioned: the **Phase Controller**. It consists of a simple flip-flop that toggles its value every clock cycle. The regular output is used to signal **Phase 1**, while the negated output represents **Phase 2**.
