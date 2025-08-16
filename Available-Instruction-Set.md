@@ -1,3 +1,5 @@
+> [[**← Previous Page**](./introduction) | [**Next Page →**](./available-non-isa-features)]
+
 # Base Instruction Set
 
 The DRISC-V Architecture uses RV32I as its base, meaning it operates with 32-bit instructions and 32-bit memory addresses. It includes 32 general-purpose registers available for most operations.
@@ -102,7 +104,7 @@ System instructions provide access to privileged operations and special architec
 
 The DRISC architecture provides 4 ISA extensions: `U`, `Zmmul`, `Zicsr` and the `Zicntr`.
 
-## Zmmul
+## Zmmul Extension
 
 The **Zmmul** extension enables multiplication operations in the ALU (Arithmetic and Logic Unit). Its name may seem complex, but it simply refers to a subset of the broader **M extension**, which also includes division and modulo operations.
 
@@ -112,7 +114,13 @@ All multiplication operations are handled through the `OP` instruction format an
 
 Currently, the implementation does not include any optimization for consecutive instructions that retrieve both the upper and lower parts of the result. This choice simplifies the design and keeps the architecture clean for educational and prototyping purposes.
 
-## Zicsr Extension Overview
+## U Extension
+
+With only the base instruction set, the RISC-V architecture operates exclusively in what is called **Machine mode** (also known as *kernel mode* in other architectures). In this mode, programs have unrestricted access to all system resources. While this may be acceptable for certain applications, modern general-purpose computing requires a more secure and controlled environment—where critical operations are reserved for the operating system (OS), and user applications are limited in what they can access.
+
+RISC-V defines three privilege levels, but in DRISC-V only two are relevant: **Machine mode (M)** and **User mode (U)**. The **U extension** introduces support for user mode by defining key registers and control signals that enable privilege separation. This allows the processor to distinguish between trusted system-level code and untrusted user-level applications, laying the foundation for multitasking, memory protection, and secure execution.
+
+## Zicsr Extension
 
 The **Zicsr** extension introduces support for **Control and Status Registers (CSRs)** in RISC-V, along with a set of system-level instructions that enable their manipulation. These instructions facilitate operations such as system calls, environment breaks, and other privileged tasks.
 
@@ -144,3 +152,17 @@ CSRs provide essential information about the processor’s current state. This i
 | `cycleh`     | Upper 32 bits of `cycle`                         |                                             |
 | `timeh`      | Upper 32 bits of `time`                          |                                            |
 | `instreth`   | Upper 32 bits of `instret`                       |                                             |
+
+Each register has its own format, minimum privilege level required for access, and may contain read-only fields. Detailed information about these characteristics can be found in the [Privileged RISC-V Specification](https://drive.google.com/file/d/17GeetSnT5wW3xNuAHI95-SI1gPGd5sJ_/view). The previous table outlines the implementation of each CSR, indicating which bits are implemented and whether they are read-only.
+
+### Zicntr Extension
+ 
+## Zicntr Extension Summary
+
+The **Zicntr** extension defines three essential read-only counters in RISC-V: `cycle`, `time`, and `instret`. These counters track the number of clock cycles executed, real-time elapsed, and instructions retired, respectively. Zicntr depends on the **Zicsr** extension for CSR access.
+
+These counters are fundamental for performance analysis, dynamic optimization, and real-time applications. Each counter is 64 bits wide, but since CSRs are limited to 32 bits in systems like DRISC-V, the lower and upper parts of each counter are accessed separately through different CSRs.
+
+While the counters are standardized, their behavior may vary slightly depending on the execution environment. For example, the rate at which `cycle` increments depends on the processor's clock, and `time` reflects wall-clock time with platform-specific accuracy. Instruction retirement excludes operations that trigger synchronous exceptions, such as `ECALL` and `EBREAK`.
+
+In DRISC-V, the `instret` counter increases once every two clock cycles, which corresponds to the length of each pipeline cycle and, consequently, the time it takes for each instruction to complete. Although `time` is intended to use a real-time clock, its value is simulated in DRISC-V environments. Further details on this simulation will be provided in the corresponding documentation pages.
