@@ -120,9 +120,7 @@ CSRs provide essential information about the processor’s current state. This i
 
 > **Note:** Not all CSRs defined in the RISC-V specification are required to be implemented. Additionally, some implemented CSRs may not support all specified bits. Certain CSRs are introduced through other extensions, which will be discussed in later sections.
 
----
-
-## Machine-Level CSRs and Counters
+### Machine-Level CSRs and Counters
 
 | Register     | Description                                      | Notes                                                                 |
 |--------------|--------------------------------------------------|-----------------------------------------------------------------------|
