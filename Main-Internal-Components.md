@@ -29,7 +29,7 @@ The following image shows a simplified diagram of all internal components, along
 
 Both simulations have been configured so that the CSR Controller can be easily removed. This allows for a simpler system configuration and disables the `U`, `Zicsr`, and `Zicntr` extensions.
 
-#Timing and Pipeline
+# Timing and Pipeline
 
 The DRISC-V is a pipelined architecture, meaning multiple steps of each instruction processing are executed in parallel. It uses a 3-cycle pipeline, with each cycle divided into 2 phases. Below is an enhanced representation of the pipeline stages:
 
