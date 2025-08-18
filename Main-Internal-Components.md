@@ -1,3 +1,4 @@
+> [[**← Previous Page**](./available-non-isa-features) | [**Next Page →**](./alu)]
 # Introduction
 The DRISC-V architecture is composed of six internal components: the **ALU**, the **Register File**, the **Program Counter**, the **Input Buffer**, the **Operation Controller**, and the **CSR Controller**.
 
@@ -28,4 +29,19 @@ The following image shows a simplified diagram of all internal components, along
 
 Both simulations have been configured so that the CSR Controller can be easily removed. This allows for a simpler system configuration and disables the `U`, `Zicsr`, and `Zicntr` extensions.
 
-There is also a small component that was not previously mentioned: the **Phase Controller**. It consists of a simple flip-flop that toggles its value every clock cycle. The regular output is used to signal **Phase 1**, while the negated output represents **Phase 2**.
+#Timing and Pipeline
+
+The DRISC-V is a pipelined architecture, meaning multiple steps of each instruction processing are executed in parallel. It uses a 3-cycle pipeline, with each cycle divided into 2 phases. Below is an enhanced representation of the pipeline stages:
+
+| **Cycle** | **Phase 1**                  | **Phase 2**                          |
+|-----------|------------------------------|--------------------------------------|
+| 1         | Instruction Fetch (IF)       | Instruction Decode (ID)              |
+| 2         | Execute (EX)                 | Memory Access or Register Write (MEM/WB) |
+| 3         | Register Write from Load (WB)| —                                    |
+
+The double phase allows the pipeline to operate using a single bus to transfer instructions and data from outside the data bus. For example, while the first phase is used to fetch the instruction from memory, the second phase allows the same bus to receive or send data to memory during load and store instructions.
+
+Additionally, since data needs to be fetched from memory in load instructions during the second phase of the pipeline, and only then is the valid size (byte, short, word, signed/unsigned) calculated, the load instruction requires an extra cycle to write back the loaded value into the registers.
+
+The processor also contains a small component that was not previously mentioned: the **Phase Controller**. It consists of a simple flip-flop that toggles its value every clock cycle. The regular output is used to signal **Phase 1**, while the negated output represents **Phase 2**.
+
