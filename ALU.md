@@ -1,3 +1,4 @@
+> [[**← Previous Page**](./main-internal-components) | [**Next Page →**](./register-file)]
 # The Arithmetic and Logic Unit
 
 The Arithmetic and Logic Unit (ALU) is essentially the calculator of the processor. It is responsible for executing the various mathematical operations defined in the ISA. An ALU can operate in different ways depending on the architecture, but in **DRISC-V**, we can think of it as performing a simple two-operand mathematical operation:
@@ -85,3 +86,78 @@ The selection is done using **two multiplexers**:
 - The second is **4-bit wide** and selects the final result from all computed operations.
 
 The **CNZV** value is only truly valid for **subtraction operations**(and only used for with subration operations), but it can still return values for other operations, even if they are not meaningful in context.
+
+# System Verilog Code
+The following code is the System Verilog version of the ALU:
+``` sv
+`timescale 1s/1s
+// Inputs and Outputs
+module alu(
+    input use_pc,
+    input [31:0] a,
+    input [31:0] program_counter,
+    input use_immediate,
+    input [31:0] b,
+    input [31:0] immediate,
+    input [4:0] operation,
+    output logic [31:0] result,
+    output logic [3:0] cnzv
+    );
+// First part, source selection and immediate operation bit masking.
+    wire [4:0]op = (use_immediate & ~(operation == 1 | operation == 5 | operation == 21)) ?
+                        {2'b0, operation[2:0]} :
+                        operation;
+
+    wire [31:0] source1 = use_pc ? program_counter : a;
+    wire [31:0] source2 = use_immediate ? immediate : b;
+
+    always@ * begin
+//Second and Third parts(The Case operation generates the multiplexes)
+        case(op)
+            0: {cnzv[0], result} = source1 + source2;
+            1: result = source1 << source2[4:0];
+            2: result = ($signed(source1) < $signed(source2)) ? 1 : 0;
+            3: result = ($unsigned(source1) < $unsigned(source2)) ? 1 : 0;
+            4: result = source1 ^ source2;
+            5: result = source1 >> source2[4:0];
+            6: result = source1 | source2;
+            7: result = source1 & source2;
+            8: result = source1 * source2;
+            9: begin
+                logic [63:0] r64;
+                r64 = $signed(source1) * $signed(source2);
+                result = r64[63:32];
+            end
+            10: begin
+                logic [63:0] r64;
+                r64 = $signed({source1[31],source1}) * $signed({1'b0, source2});
+                result = r64[63:32];
+            end
+            11: begin
+                logic [63:0] r64;
+                r64 = source1 * source2;
+                result = r64[63:32];
+            end
+            16: {cnzv[0], result} = source1 - source2;
+            21: result = $signed(source1) >>> source2[4:0];
+            default: result = 32'b0;
+        endcase
+//CNZV Final calculation.
+        cnzv[3:1] = {
+            (operation == 16 ^ (source1[31] == source2[31]) && (result[31] != source1[31])),
+            result == 0,
+            result[31]
+        };
+    end
+endmodule
+```
+
+# Uses for ALU
+
+The ALU is the primary component used for both `OP` and `OP-IMM` instructions. But beyond that, in **DRISC-V**, it is also utilized for **branch instructions** and the **AUIPC** instruction.
+
+In branch instructions, the selected operation is always **subtraction**. This is because subtraction provides all the necessary information through the `CNZV` flags to evaluate comparisons effectively.
+
+In addition to branch operations, the **AUIPC** instruction captures the value of the **program counter** and adds an **immediate value** to it.
+
+In older versions of DRISC, the ALU's adder was used to calculate jump addresses for the program counter. However, to support pipelining during branch instructions, an additional **adder circuit** was introduced inside the Program Counter itself.
