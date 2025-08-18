@@ -1,3 +1,4 @@
+> [[**← Previous Page**](./alu) | [**Next Page →**](./program-counter)]
 # The Register File
 
 The **Register File** is the component responsible for managing the general-purpose registers of the processor. It stores the data used by most instructions. The file contains **32 registers**, each with specific labels and functions as [previously described](https://github.com/Diogo-Valadares/Didatic-RISC-V/wiki/available-instruction-set#rv32i-registers). It also includes connections to the **A**, **B**, and **C** buses, along with an input for the addresses of the currently active registers.
