@@ -1,4 +1,4 @@
-> [[**← Previous Page**](./introduction) | [**Next Page →**](./available-non-isa-features)]
+> [[**← Previous Page**](./introduction) | [**Next Page →**](./Available-Non‐ISA-Features)]
 
 # Base Instruction Set
 
