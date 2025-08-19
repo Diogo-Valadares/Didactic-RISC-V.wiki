@@ -27,3 +27,5 @@ You can see in the image of the component that it contains the value of most CSR
 
 # Inside the CSR Controller
 <img alt="CSR_Controller" src="https://github.com/user-attachments/assets/0434b4ea-7843-4657-bf8d-aaa25a97b9e9" />
+
+The CSR Controller can be divided into multiple parts.
