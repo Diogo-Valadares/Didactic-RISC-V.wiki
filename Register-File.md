@@ -3,8 +3,6 @@
 
 The **Register File** is the component responsible for managing the general-purpose registers of the processor. It stores the data used by most instructions. The file contains **32 registers**, each with specific labels and functions as [previously described](https://github.com/Diogo-Valadares/Didatic-RISC-V/wiki/available-instruction-set#rv32i-registers). It also includes connections to the **A**, **B**, and **C** buses, along with an input for the addresses of the currently active registers.
 
-The following image shows the Logisim component of the Register File:
-
 <p align="center">
   <img alt="image" width="500" src="https://github.com/user-attachments/assets/70894220-67ff-47be-8605-363f6ace553a" />
 </p>
