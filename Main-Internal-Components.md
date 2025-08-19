@@ -43,5 +43,17 @@ The double phase allows the pipeline to operate using a single bus to transfer i
 
 Additionally, since data needs to be fetched from memory in load instructions during the second phase of the pipeline, and only then is the valid size (byte, short, word, signed/unsigned) calculated, the load instruction requires an extra cycle to write back the loaded value into the registers.
 
+Below is an example of pipeline execution over time. Note that there is no need to insert bubbles to prevent hazards. However, after any jump instruction (`JAL`, `JALR`, `Branch`, `MRET` or `System Trap`), the instruction that would have been executed next is **flushed** and does not proceed through the pipeline.
+
+| Time | 1      | 2      | 3       | 4       | 5       | 6       | 7       | 8       |
+|------|--------|--------|---------|---------|---------|---------|---------|---------|
+| OP   | IF-ID  | EX-WB  |   —     |         |         |         |         |         |
+| Load |        | IF-ID  | EX-MEM  | WB-__   |         |         |         |         |
+| OP   |        |        | IF-ID   | EX-WB   | —       |         |         |         |
+| Jump |        |        |         | IF-ID   | EX-MEM  | —       |         |         |
+| OP   |        |        |         |         | IF-ID   | —       | —       |         |
+| Store|        |        |         |         |         | IF-ID   | EX-MEM  | —       |
+
+
 The processor also contains a small component that was not previously mentioned: the **Phase Controller**. It consists of a simple flip-flop that toggles its value every clock cycle. The regular output is used to signal **Phase 1**, while the negated output represents **Phase 2**.
 
