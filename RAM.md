@@ -1,3 +1,4 @@
+> [[**← Previous Page**](./input-buffer) | [**Next Page →**](./operation-controller)]
 # The Random Access Memory
 The Random Access Memory (RAM) is an external component responsible for storing instructions and data for the system. Although RAM is not an internal component, it is required for the basic functionality of the system.
 
