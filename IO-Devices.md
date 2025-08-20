@@ -1,4 +1,4 @@
-> [[**← Previous Page**](./csr-controller) | [**Next Page →**](./keyboard)]
+> [[**← Previous Page**](./csr-controller) | [**Next Page →**](./User-Input)]
 # The Input/Output Devices
 
 Input/Output devices are external components that communicate through the processor's IO Bus and pads.
