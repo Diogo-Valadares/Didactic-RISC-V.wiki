@@ -2,8 +2,6 @@
 
 ## [**Architecture Overview**](./architecture-overview)
 
-## [**Architecture Overview**](./architecture-overview)
-
 1. [**Overview**](./architecture-overview)  
    - 1.1 [Introduction](./introduction)  
    - 1.2 [RISC-V Implementation](./risc-v-implementation)  
