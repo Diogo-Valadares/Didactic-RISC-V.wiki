@@ -26,7 +26,87 @@ In addition to these connections, the CSR Controller also interfaces with the A 
 
 You can see in the image of the component that it contains the value of most CSRs listed in the (Available ISA Page)[./available-instruction-set#machine-level-csrs-and-counters]. Not all are 32 bit, and the reason for that is that not all bits are necessary to be stored, and instead can be hardwired to zero. The CSRs that are not present aren't obtained through registers, and those are the mip, that is obtained through the the interrupt signals inputs, and the time CSR, which is mapped in memory and [obtained from an external device](./real-time-device).
 
+# CSR Controller Behavior.
+
+Before looking how the circuit is configured internaly it is important to understand the logic of what is happening.
+
+
+
+ The CSR Controller can be devided into a synchronous and a asynchronous routine. 
+### Synchronous Routine
+```PSEUDO
+If system is in reset state:
+    Initialize all registers with their default values
+
+Else if system is in phase 2:
+    If there is an interrupt OR an exception:
+        Execute the trap handling routine
+    Else if the instruction is MRET:
+        Execute the MRET routine
+    Else if the instruction is a CSR operation AND the CSR is valid:
+        Update the selected CSR with the newly calculated value
+
+    If there is NO exception:
+        Increment the instruction counter (INSTRET = INSTRET + 1)
+
+Else if system is in phase 1 AND the instruction is a CSR operation AND the CSR is valid:
+    Set bus C to the value of the selected register
+
+If system is NOT in reset state:
+    Increment the cycle counter (CYCLE = CYCLE + 1)
+```
+#### Function that calculates new CSR Values
+```
+Inputs: Register, Data  
+Output: New CSR value
+
+If the operation mode is "write":
+    Return Data
+
+Else if the operation mode is "set":
+    Return (Register OR Data)
+
+Else if the operation mode is "clear":
+    Return (Register AND NOT Data)
+```
+Else:
+    Return no value
+
+
+### Asynchronous Routine
+
+```PSEUDO
+Initialize asynchronous signals:
+    Interrupt ← FALSE
+    Exception ← FALSE
+    Cause ← None
+    Value ← 0
+
+If interrupts are enabled OR system is in User Mode:
+    If interrupt X is enabled AND pending:
+        Interrupt ← TRUE
+        Cause ← Interrupt X
+
+If Interrupt is TRUE:
+    If MTVEC is in vectored mode:
+        Target Address ← MTVEC + (Cause × 4)
+    Else:
+        Target Address ← MTVEC
+
+Else if any exception condition is TRUE:
+    Exception ← TRUE
+    Cause ← Exception code
+    Value ← Current instruction, calculated address, or 0
+
+Else if instruction is MRET:
+    Target Address ← MEPC
+
+If Exception is TRUE:
+    Target Address ← MTVEC
+```
 # Inside the CSR Controller
 <img alt="CSR_Controller" src="https://github.com/user-attachments/assets/0434b4ea-7843-4657-bf8d-aaa25a97b9e9" />
 
 The CSR Controller can be divided into multiple parts.
+
+
