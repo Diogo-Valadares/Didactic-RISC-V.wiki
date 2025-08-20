@@ -17,12 +17,12 @@
  2.7 [CSR Controller](./csr-controller)  
 
 3. [**I/O Devices**](./io-devices)  
- 3.1 [Input Devices](./input-devices)  
-  3.1.1 [Keyboard](./keyboard)  
-  3.1.2 [Switches and Joystick](./switches-and-joystick)  
-  3.1.3 [Random Number Generator](./random-number-generator)  
+ 3.1 Input Devices
+  3.1.1 [Keyboard](./User-Input#the-keyboard))  
+  3.1.2 [Switches and Joystick](./User-Input#the-joystick)  
+  3.1.3 [Random Number Generator](./User-Input#the-random-number-generator)  
   3.1.4 [Real-Time Device](./real-time-device)  
- 3.2 [Output Devices](./output-devices)  
+ 3.2 Output Devices
   3.2.1 [Screen](./screen)  
   3.2.2 [Terminal](./terminal)  
   3.2.3 [Software Interrupt Register](./software-interrupt-register)  
