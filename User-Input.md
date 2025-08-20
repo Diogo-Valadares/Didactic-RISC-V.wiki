@@ -1,5 +1,5 @@
 > [[**← Previous Page**](./io-devices) | [**Next Page →**](./real-time-device)]
-Previous Page, 
+
 # User Input
 
 User Input consists of 4 bytes, each representing a different device. These bytes can be accessed using the following instructions:
