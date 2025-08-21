@@ -13,11 +13,8 @@ Below is a summary of the main sections available:
 ### [Architecture Overview](./Architecture-Overview)  
 Details the internal structure of the DRISC-V processor, with a breakdown of its components and how they implement the RV32IM Zmmul Zicsr RISC-V specification. Includes a brief overview of available I/O devices.
 
-### [Logisim Simulation](./Logisim-Simulation)  
-Presents the graphical simulation models built in Logisim, including instructions on how to run, modify, and experiment with the architecture using a visual interface.
-
-### [SystemVerilog Simulation](./SystemVerilog-Simulation)  
-Presents the simulation environment implemented in SystemVerilog, including instructions on how to run, modify, and experiment with the architecture using HDL code.
+### [Running the Simulation](./running-the-simulation)  
+Presents the graphical simulation models built in Logisim as well as the simulation environment implemented in SystemVerilog, including instructions on how to run, modify, and experiment with the architecture.
 
 ### [Assembler Guide](./Assembler-Guide)  
 Describes how to use the custom C# assembler developed for this project, including steps to assemble programs and load them into the simulation environments.
