@@ -28,8 +28,10 @@
      - 3.2.2 [Terminal](./terminal)  
      - 3.2.3 [Software Interrupt Register](./software-interrupt-register)
 
-## [**Logisim Simulation**](./logisim-simulation)
+## [**The Simulation**](./the-simulation)
 
-## [**SystemVerilog Simulation**](./systemverilog-simulation)
+1. [First Steps](./first-steps) 
+2. [Running the Simulation](./running-the-simulation)
+3. [Creating Modifications](./creating-modifications)
 
 ## [**Assembler Guide**](./assembler-guide)
