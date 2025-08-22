@@ -18,6 +18,3 @@ Presents the graphical simulation models built in Logisim as well as the simulat
 
 ### [Assembler Guide](./Assembler-Guide)  
 Describes how to use the custom C# assembler developed for this project, including steps to assemble programs and load them into the simulation environments.
-
-### [Extras & Resources](./Extras-and-Resources)
-stub: TODO
