@@ -1,3 +1,4 @@
+> [[**← Previous Page**](./Running-the-Simulation) | [**Next Page →**](./assembler-guide)]
 # Creating Modifications
 
 Once you've explored the simulation and run your own programs, you might feel ready to tweak or expand the system. This guide walks you through how to do that, while offering practical advice for debugging along the way.
@@ -37,9 +38,13 @@ SystemVerilog offers a more stable and detailed waveform inspection through its 
 </p>
 
 ## Adding Internal Components
+## Adding Internal Components
 
-Adding internal components is a little bit more complex, because now you will need to create new control signals and custom interfaces in order to make your new component work. If you are adding any feature present in the RISC-V Specification, it will be easier because you won't need to think too much on compatibility between your component and the rest of the system, but there will still be challenges. 
+Adding internal components is a bit more involved than working with external ones, since it requires creating new control signals and custom interfaces to ensure your component integrates properly with the processor. If you're implementing a feature already defined in the RISC-V specification, the process becomes more straightforward—you won’t need to worry as much about compatibility with the rest of the system. Still, there will be design challenges to overcome.
 
-The same way as external devices, you may start developing your new component first before changing anything else in the processor. The connections you will need to think are the internal busses it will use(A, B, C, Immediate and PC), communication lines to other componnents if you are considering some deeper type of integration, like was done with the CSR Controller, and finally what type of control it will need and which instructions will generate the signals. 
+Just like with external devices, it's a good idea to begin by developing your component in isolation. Once it behaves as expected, you can start planning how it will connect to the processor. Consider which internal buses it will interact with—such as A, B, C, Immediate, and PC—and whether it needs to communicate with other components. If you're aiming for deeper integration, like the CSR Controller, you'll also need to define how control signals are generated and which instructions will trigger them.
 
-After creating your component, you will need to start modifying the Operation Controller. If your component is called by an uniplemented instruction, you will need to add its decoding to the OPCode decoder PLA and expand its output count.
+Once your component is ready, the next step is to modify the Operation Controller. If your component responds to an instruction that hasn’t been implemented yet, you’ll need to add decoding logic to the OPCode decoder PLA and expand its output accordingly. You can also use instruction fields like `funct3` or `funct7` to fine-tune the behavior of your component.
+
+And if you're introducing a new control signal, don’t forget to register it before propagating it to other parts of the system. This ensures proper synchronization and avoids unexpected behavior during execution.
+
