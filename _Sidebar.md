@@ -1,4 +1,4 @@
-# [DRISC-V Architecture Wiki](../)
+# [DRISC-V Architecture Wiki](./wiki)
 
 ## [**Architecture Overview**](./architecture-overview)
 
@@ -35,3 +35,6 @@
 3. [Creating Modifications](./creating-modifications)
 
 ## [**Assembler Guide**](./assembler-guide)
+
+1. [Assembly Structure](./assembly-structure)
+2. [Assembling Your Program](./assembling-your-program)
