@@ -1,4 +1,4 @@
-# [DRISC-V Architecture Wiki](./wiki)
+# [DRISC-V Architecture Wiki](./)
 
 ## [**Architecture Overview**](./architecture-overview)
 
