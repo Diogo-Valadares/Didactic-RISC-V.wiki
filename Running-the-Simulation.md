@@ -1,4 +1,4 @@
-> [[**← Previous Page**](./first-steps) | [**Next Page →**](./creating-modifications)]
+> [[**← Previous Page**](./first-steps) | [**Next Page →**](./program-index)]
 # Running the Simulation
 ## Logisim Evolution
 
