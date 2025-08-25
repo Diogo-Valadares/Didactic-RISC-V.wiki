@@ -1,4 +1,4 @@
-> [[**← Previous Page**](./Running-the-Simulation) | [**Next Page →**](./assembler-guide)]
+> [[**← Previous Page**](./program-index) | [**Next Page →**](./assembler-guide)]
 # Creating Modifications
 
 Once you've explored the simulation and run your own programs, you might feel ready to tweak or expand the system. This guide walks you through how to do that, while offering practical advice for debugging along the way.
