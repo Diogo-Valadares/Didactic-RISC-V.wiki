@@ -32,7 +32,8 @@
 
 1. [First Steps](./first-steps) 
 2. [Running the Simulation](./running-the-simulation)
-3. [Creating Modifications](./creating-modifications)
+3. [Program Index](./program-index)
+4. [Creating Modifications](./creating-modifications)
 
 ## [**Assembler Guide**](./assembler-guide)
 
