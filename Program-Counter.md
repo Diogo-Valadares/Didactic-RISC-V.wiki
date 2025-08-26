@@ -1,3 +1,4 @@
+[[Português](./Contador-de-Progama)]
 > [[**← Previous Page**](./register-file) | [**Next Page →**](./input-buffer)]
 # The Program Counter
 
