@@ -1,3 +1,4 @@
+[[Português](./estrutura-do-assembly)]
 > [[**← Previous Page**](./assembler-guide) | [**Next Page →**](./assembling-your-program)]
 # Assembly Structure
 
