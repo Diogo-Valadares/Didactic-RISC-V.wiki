@@ -6,7 +6,7 @@
    - 1.1 [Introduction](./introduction)  
    - 1.2 [RISC-V Implementation](./risc-v-implementation)  
      - 1.2.1 [Available Instruction Set](./available-instruction-set)  
-     - 1.2.2 [Available Non-ISA Features](./available-non-isa-features)  
+     - 1.2.2 [Available Non-ISA Features](./Available-Non‐ISA-Features)  
 
 2. [**Main Internal Components**](./main-internal-components)  
    - 2.1 [ALU](./alu)  
