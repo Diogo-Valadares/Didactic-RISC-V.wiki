@@ -1,3 +1,4 @@
+[[Português](./Buffer-de-entrada)]
 > [[**← Previous Page**](./program-counter) | [**Next Page →**](./ram)]
 # The Input Buffer
 
