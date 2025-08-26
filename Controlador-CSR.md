@@ -57,3 +57,60 @@ Senão, se o sistema estiver na fase 1 E a instrução for uma operação de CSR
 
 Se o sistema NÃO estiver em estado de reset:
     Incrementar o contador de ciclos (CYCLE = CYCLE + 1)
+```
+
+#### Função que calcula novos valores de CSR
+```PSEUDO
+Entradas: Registrador, Dados  
+Saída: Novo valor de CSR
+
+Se o modo de operação for "escrita":
+    Retornar Dados
+
+Senão, se o modo for "set":
+    Retornar (Registrador OU Dados)
+
+Senão, se o modo for "clear":
+    Retornar (Registrador E NÃO Dados)
+
+Senão:
+    Não retornar valor
+```
+
+### Rotina Assíncrona
+```PSEUDO
+Inicializar sinais assíncronos:
+    Interrupção ← FALSO
+    Exceção ← FALSO
+    Causa ← Nenhuma
+    Valor ← 0
+
+Se interrupções estiverem habilitadas OU o sistema estiver em Modo Usuário:
+    Se a interrupção X estiver habilitada E pendente:
+        Interrupção ← VERDADEIRO
+        Causa ← Interrupção X
+
+Se Interrupção for VERDADEIRA:
+    Se MTVEC estiver em modo vetorizado:
+        Endereço de Destino ← MTVEC + (Causa × 4)
+    Senão:
+        Endereço de Destino ← MTVEC
+
+Senão, se qualquer condição de exceção for VERDADEIRA:
+    Exceção ← VERDADEIRA
+    Causa ← Código da exceção
+    Valor ← Instrução atual, endereço calculado ou 0
+
+Senão, se a instrução for MRET:
+    Endereço de Destino ← MEPC
+
+Se Exceção for VERDADEIRA:
+    Endereço de Destino ← MTVEC
+```
+
+# Dentro do Controlador de CSR
+
+<img alt="Circuito Interno do CSR" src="https://github.com/user-attachments/assets/0434b4ea-7843-4657-bf8d-aaa25a97b9e9" />
+
+O Controlador de CSR pode ser dividido em múltiplas partes.
+```
