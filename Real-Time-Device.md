@@ -1,3 +1,4 @@
+[[Português](./dispositivo-de-tempo-real)]
 > [[**← Previous Page**](./User-Input#the-random-number-generator) | [**Next Page →**](./screen)]
 # The Real-Time Device
 
