@@ -1,3 +1,4 @@
+[[Português](./componentes-internos-principais)]
 > [[**← Previous Page**](./Available-Non‐ISA-Features) | [**Next Page →**](./alu)]
 # Introduction
 The DRISC-V architecture is composed of six internal components: the **ALU**, the **Register File**, the **Program Counter**, the **Input Buffer**, the **Operation Controller**, and the **CSR Controller**.
