@@ -1,10 +1,10 @@
-# 🧪 The Simulation
+# 🧪 A Simulação
 
-This section provides a quick overview of how to set up, run, and customize the simulation to suit your needs.
+Esta seção fornece uma visão geral rápida de como configurar, executar e personalizar a simulação de acordo com suas necessidades.
 
-## 📘 Summary
+## 📘 Sumário
 
-1. [First Steps](./first-steps) — Initial setup and prerequisites  
-2. [Running the Simulation](./running-the-simulation) — How to execute and monitor the simulation
-3. [Program Index](./program-index) - A list of the available programs for the simulation
-4. [Creating Modifications](./creating-modifications) — Tips for customizing and extending functionality
+1. [Primeiros Passos](./primeiros-passos) — Configuração inicial e pré-requisitos  
+2. [Executando a Simulação](./executando-a-simulação) — Como executar e monitorar a simulação  
+3. [Índice de Programas](./índice-de-programas) — Lista dos programas disponíveis para a simulação  
+4. [Criando Modificações](./criando-modificações) — Dicas para personalizar e expandir funcionalidades
