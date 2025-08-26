@@ -1,3 +1,4 @@
+[[Português](./Tela)]
 > [[**← Previous Page**](./Real-Time-Device) | [**Next Page →**](./terminal)]
 # The Screen
 
