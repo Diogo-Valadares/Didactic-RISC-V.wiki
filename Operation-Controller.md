@@ -1,3 +1,4 @@
+[[Português](./Controlador-de-Operações)]
 > [[**← Previous Page**](./ram) | [**Next Page →**](./csr-controller)]
 # The Operation Controller
 
