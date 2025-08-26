@@ -1,9 +1,9 @@
 [[English](./User-Input)]
 > [[**← Página Anterior**](./dispositivos-de-e-s) | [**Próxima Página →**](./dispositivo-de-tempo-real)]
 
-# Entrada do Usuário
+# Entrada de Usuário
 
-A entrada do usuário consiste em 4 bytes, cada um representando um dispositivo diferente. Esses bytes podem ser acessados com as seguintes instruções:
+A entrada de usuário consiste em 4 bytes, cada um representando um dispositivo diferente. Esses bytes podem ser acessados com as seguintes instruções:
 
 ```asm
 la t0 0x00fffffc
