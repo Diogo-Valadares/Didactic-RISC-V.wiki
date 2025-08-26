@@ -1,0 +1,1 @@
+> [[**← Previous Page**](./Conjunto-de-Instruções-Disponível) | [**Next Page →**](./componentes-internos-principais)]
