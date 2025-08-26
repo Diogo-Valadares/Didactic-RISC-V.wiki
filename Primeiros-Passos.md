@@ -1,5 +1,5 @@
 [[English](./First-Steps)]
-> [[**← Página Anterior**](./a-simulacao) | [**Próxima Página →**](./executando-a-simulacao)]
+> [[**← Página Anterior**](./a-simulacao) | [**Próxima Página →**](./Executando-a-Simulação)]
 # Primeiros Passos
 
 Antes de executar a simulação, algumas ferramentas são necessárias. Este não é um guia passo a passo preciso, mas fornece todas as informações que você precisa para começar.
