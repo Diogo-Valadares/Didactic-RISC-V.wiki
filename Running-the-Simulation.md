@@ -1,3 +1,4 @@
+[[Português](./Executando-a-Simulação)]
 > [[**← Previous Page**](./first-steps) | [**Next Page →**](./program-index)]
 # Running the Simulation
 ## Logisim Evolution
