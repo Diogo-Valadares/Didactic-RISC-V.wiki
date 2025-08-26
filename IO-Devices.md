@@ -1,3 +1,4 @@
+[[Português](./dispositivos-de-e-s)]
 > [[**← Previous Page**](./csr-controller) | [**Next Page →**](./User-Input)]
 # The Input/Output Devices
 
