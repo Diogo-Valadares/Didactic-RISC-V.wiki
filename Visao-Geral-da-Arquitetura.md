@@ -1,5 +1,5 @@
 [[English](./Architecture-Overview)]
-> [[**← Página Anterior**](./início) | [**Próxima Página →**](./introducao)]
+> [[**← Página Anterior**](./início) | [**Próxima Página →**](./Introdução)]
 
 # 🖥️ A Arquitetura DRISC-V
 
