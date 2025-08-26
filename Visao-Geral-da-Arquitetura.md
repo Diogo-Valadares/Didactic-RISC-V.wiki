@@ -11,7 +11,7 @@ Este capítulo fornece informações detalhadas sobre a implementação da **arq
 
 ### 1. Visão Geral
 
-#### [1.1 Introdução](./introducao)  
+#### [1.1 Introdução](./Introdução)  
 > Contexto geral e objetivos do projeto DRISC-V.
 
 #### 1.2 Implementação do RISC-V
