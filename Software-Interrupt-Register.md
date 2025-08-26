@@ -1,5 +1,5 @@
 [[Português](./registrador-de-interrupcao-por-software)]
-> [[**← Previous Page**](./terminal-%28pt‐br%29) | [**Next Page →**](./the-simulation)]
+> [[**← Previous Page**](./terminal) | [**Next Page →**](./the-simulation)]
 # The Software Interrupt Register
 
 The Software Interrupt Register, similar to the Real-Time Device, is a memory-mapped CSR component. In this case, it serves as an interrupt signal for the `mip` CSR. This register allows software and other harts (processor cores) to trigger an interrupt by writing to it. It is implemented as a simple register connected to a single byte of memory.
