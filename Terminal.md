@@ -1,3 +1,4 @@
+[[Português](./terminal-%28pt‐br%29)]
 > [[**← Previous Page**](./screen) | [**Next Page →**](./software-interrupt-register)]
 # The Terminal
 
