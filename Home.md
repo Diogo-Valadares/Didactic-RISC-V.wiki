@@ -1,3 +1,4 @@
+[[pt-br](./pt-br)]
 # Welcome to the Didactic RISC-V Wiki!
 
 In this manual, you'll find essential information about the inner workings of the architecture, along with detailed explanations of the various features available in the project.
