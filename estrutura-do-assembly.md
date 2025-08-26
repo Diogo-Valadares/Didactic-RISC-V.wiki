@@ -3,7 +3,7 @@
 
 # Estrutura do Assembly
 
->Antes de começar seus próprios programas, é recomendado instalar o Notepad++ para destacar a sintaxe, conforme descrito nos [primeiros passos](https://github.com/Diogo-Valadares/Didatic-RISC-V/wiki/first-steps)
+>Antes de começar seus próprios programas, é recomendado instalar o Notepad++ para destacar a sintaxe, conforme descrito nos [primeiros passos](https://github.com/Diogo-Valadares/Didatic-RISC-V/wiki/primeiros-passos)
 
 Para criar um novo programa para a arquitetura, você precisará criar um arquivo em uma pasta visível para o assembler. Neste repositório, essa pasta está localizada em `DRISC Programs/src/`. O arquivo também deve ter a extensão `.dasm`.
 
