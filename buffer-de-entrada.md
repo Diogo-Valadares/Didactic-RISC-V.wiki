@@ -1,5 +1,5 @@
 [[English](./Input-buffer)]
-> [[**← Página Anterior**](./contador-de-programa) | [**Próxima Página →**](./RAM-(pt-br)]
+> [[**← Página Anterior**](./contador-de-programa) | [**Próxima Página →**](./RAM-(pt-br))]
 
 # O Buffer de Entrada
 
