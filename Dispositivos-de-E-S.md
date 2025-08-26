@@ -1,5 +1,5 @@
 [[English](./IO-Devices)]
-> [[**← Página Anterior**](./controlador-csr) | [**Próxima Página →**](./entrada-do-usuário)]
+> [[**← Página Anterior**](./controlador-csr) | [**Próxima Página →**](./entrada-de-usuário)]
 
 # Os Dispositivos de Entrada/Saída
 
