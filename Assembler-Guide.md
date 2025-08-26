@@ -1,8 +1,8 @@
-# 🧪 Assembler Guide
+# 🧪 Guia do Assembler
 
-This section explains how to use the assembler and how to create new programs using the available instructions.
+Esta seção explica como utilizar o assembler e como criar novos programas usando as instruções disponíveis.
 
-## 📘 Summary
+## 📘 Resumo
 
-1. [Assembly Structure](./assembly-structure) — Learn how to structure your program and explore the full list of supported instructions.
-2. [Assembling Your Program](./assembling-your-program) — A quick guide on how to run the assembler and compile your code.
+1. [Estrutura do Assembly](./estrutura-do-assembly) — Aprenda como estruturar seu programa e explore a lista completa de instruções suportadas.
+2. [Montando Seu Programa](./montando-seu-programa) — Um guia rápido sobre como executar o assembler e compilar seu código.
