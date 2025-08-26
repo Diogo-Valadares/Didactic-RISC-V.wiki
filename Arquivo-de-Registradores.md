@@ -1,3 +1,4 @@
+[[English](./Register-File)] 
 > [[**← Página Anterior**](./ULA) | [**Próxima Página →**](./Contador-de-Programa)]
 # Arquivo de Registradores
 
