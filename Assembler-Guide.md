@@ -1,3 +1,4 @@
+[[Português](./Guia-do-Assembler)]
 # 🧪 Assembler Guide
 
 This section explains how to use the assembler and how to create new programs using the available instructions.
