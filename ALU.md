@@ -1,3 +1,4 @@
+[[Português](./ULA)]
 > [[**← Previous Page**](./main-internal-components) | [**Next Page →**](./register-file)]
 # The Arithmetic and Logic Unit
 
