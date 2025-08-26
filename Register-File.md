@@ -1,3 +1,4 @@
+[[Português](./Arquivo-de-registradores)]
 > [[**← Previous Page**](./alu) | [**Next Page →**](./program-counter)]
 # The Register File
 
