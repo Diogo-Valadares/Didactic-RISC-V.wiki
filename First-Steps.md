@@ -1,3 +1,4 @@
+[[Português](./Primeiros-Passos)]
 > [[**← Previous Page**](./the-simulation) | [**Next Page →**](./running-the-simulation)]
 # First Steps
 
