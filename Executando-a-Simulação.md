@@ -119,4 +119,3 @@ verilog/interface/SystemVerilogIntegration.exe
 Após iniciar o programa, você poderá visualizar a saída da tela e do terminal da simulação e digitar entradas usando o teclado.
 
 > Como mencionado na página [Primeiros Passos](./Primeiros-Passos), este executável requer o .NET Framework. Se preferir não instalá-lo, você pode baixar uma versão com o framework embutido na página de lançamentos deste repositório.
-```
