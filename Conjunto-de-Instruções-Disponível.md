@@ -1,4 +1,4 @@
-[[English](./Available-Instruction-Set/)]
+[[English](./Available-Instruction-Set)]
 > [[**← Página Anterior**](./Introdução) | [**Próxima Página →**](./funcionalidades-não-isa)]
 
 # Conjunto de Instruções Base
