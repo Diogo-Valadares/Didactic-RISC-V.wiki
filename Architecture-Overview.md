@@ -1,3 +1,4 @@
+[[português](./Visao-Geral-da-Arquitetura)]
 > [[**← Previous Page**](../) | [**Next Page →**](./introduction)]
 
 # 🖥️ The DRISC-V Architecture
