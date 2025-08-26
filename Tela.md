@@ -1,5 +1,5 @@
 [[English](./Screen)]
-> [[**← Página Anterior**](./Dispositivo-de-Tempo-Real) | [**Próxima Página →**](./terminal)]
+> [[**← Página Anterior**](./Dispositivo-de-Tempo-Real) | [**Próxima Página →**](./terminal-%28pt‐br%29)]
 
 # A Tela
 
