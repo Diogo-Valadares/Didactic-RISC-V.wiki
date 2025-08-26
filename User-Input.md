@@ -1,3 +1,4 @@
+[[Português](./Entrada-de-Usuário)]
 > [[**← Previous Page**](./io-devices) | [**Next Page →**](./real-time-device)]
 
 # User Input
