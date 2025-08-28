@@ -1,3 +1,5 @@
+[[Português](./Montando seu Programa)]
+> [[**← Previous Page**](./assembly-structure)]
 # Assembling Your Program
 
 After writing your assembly code, you may want to compile it for use in simulations. To do this, you'll need the assembler located in the [`./DRISC Programs`](https://github.com/Diogo-Valadares/Didactic-RISC-V/tree/main/DRISC%20Programs) folder. There, you'll find a collection of compiled programs along with a shortcut to the assembler.
